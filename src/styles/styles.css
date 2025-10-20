@@ -1,0 +1,181 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #fff;
+}
+
+
+
+.navbar .dropdown-menu {
+  min-width: 500px !important; /* Aumenta ancho inicial, fuerza con !important */
+  max-width: 600px !important; /* Límite máximo de ancho */
+  max-height: 700px !important; /* Altura máxima hacia abajo */
+  overflow-y: auto; /* Desplazamiento si excede */
+  min-height: 500px; /* Altura mínima para forzar visualización */
+  font-size: 25px; /* Ajusta este valor (e.g., 16px, 20px) según prefieras */
+  padding: 10px 15px; /* Aumenta el padding para que las letras no se vean apretadas */
+  background-color: #9e9e9e !important; /* Color negro para el fondo */
+  color: #000000 !important; /* Color blanco para el texto general */
+}
+
+h1 {
+  font-weight: 700;
+  color: #b1c5da; /* Unificado con frontend.css para consistencia */
+}
+
+.card {
+  border-radius: 10px;
+  border: none;
+}
+
+.card .form-label {
+  font-weight: 500;
+}
+
+.card input {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+#resultado {
+  font-size: 1.1rem;
+}
+
+img {
+  border-radius: 10px;
+}
+
+.ratio {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.modal-content {
+  border-radius: 12px;
+}
+
+.modal-header {
+  background-color: #f1f1f1;
+}
+
+.modal-title {
+  font-weight: 600;
+}
+
+/* Estilos específicos de frontend.css */
+.card-img-top {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.bg-negro {
+  background-color: #000;
+}
+
+.text-oro {
+  color: rgb(255, 254, 251);
+}
+
+.galeria-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Centrar videos y hacerlos responsivos */
+.video-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-box iframe {
+  width: 100% !important;
+  max-width: 560px;
+  height: 250px;
+  border: 0;
+  display: block;
+}
+
+/* SECCIÓN: CÓMO FUNCIONA */
+#como-funciona h2 {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+#como-funciona .info-box {
+  background-color: #fff;
+  border: 2px solid #e0e6ed;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+#como-funciona .info-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+#como-funciona h5 {
+  color: #007bff;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+#como-funciona p {
+  font-size: 1rem;
+  color: #555;
+  margin: 0;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Animación para fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
